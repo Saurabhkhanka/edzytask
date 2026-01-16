@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "title": "Math Revision",
+    "subject": "Algebra",
+    "duration": "2h",
+    "priority": "High",
+    "progress": 75
+  },
+  {
+    "id": 2,
+    "title": "Physics Quiz Prep",
+    "subject": "Mechanics",
+    "duration": "1h 30m",
+    "priority": "Medium",
+    "progress": 40
+  },
+  {
+    "id": 3,
+    "title": "Chemistry Notes",
+    "subject": "Organic",
+    "duration": "3h",
+    "priority": "Low",
+    "progress": 90
+  },
+  {
+    "id": 4,
+    "title": "Math Practice",
+    "subject": "Calculus",
+    "duration": "2h",
+    "priority": "High",
+    "progress": 60
+  },
+  {
+    "id": 5,
+    "title": "Physics Assignment",
+    "subject": "Thermodynamics",
+    "duration": "2h 15m",
+    "priority": "High",
+    "progress": 55
+  },
+  {
+    "id": 6,
+    "title": "Biology Revision",
+    "subject": "Genetics",
+    "duration": "1h",
+    "priority": "Medium",
+    "progress": 30
+  },
+  {
+    "id": 7,
+    "title": "English Reading",
+    "subject": "Literature",
+    "duration": "45m",
+    "priority": "Low",
+    "progress": 80
+  },
+  {
+    "id": 8,
+    "title": "Computer Science Practice",
+    "subject": "Data Structures",
+    "duration": "2h 30m",
+    "priority": "High",
+    "progress": 70
+  },
+  {
+    "id": 9,
+    "title": "Chemistry Revision",
+    "subject": "Physical",
+    "duration": "1h 45m",
+    "priority": "Medium",
+    "progress": 50
+  },
+  {
+    "id": 10,
+    "title": "Math Test Prep",
+    "subject": "Probability",
+    "duration": "2h",
+    "priority": "High",
+    "progress": 65
+  },
+  {
+    "id": 11,
+    "title": "Physics Numerical Practice",
+    "subject": "Optics",
+    "duration": "1h 20m",
+    "priority": "Medium",
+    "progress": 35
+  },
+  {
+    "id": 12,
+    "title": "Biology Notes",
+    "subject": "Human Anatomy",
+    "duration": "2h",
+    "priority": "Low",
+    "progress": 85
+  },
+  {
+    "id": 13,
+    "title": "History Revision",
+    "subject": "World War II",
+    "duration": "1h",
+    "priority": "Medium",
+    "progress": 45
+  },
+  {
+    "id": 14,
+    "title": "Geography Map Work",
+    "subject": "Asia",
+    "duration": "50m",
+    "priority": "Low",
+    "progress": 90
+  },
+  {
+    "id": 15,
+    "title": "Economics Study",
+    "subject": "Microeconomics",
+    "duration": "1h 30m",
+    "priority": "Medium",
+    "progress": 55
+  },
+  {
+    "id": 16,
+    "title": "Computer Science Revision",
+    "subject": "Operating Systems",
+    "duration": "2h",
+    "priority": "High",
+    "progress": 60
+  },
+  {
+    "id": 17,
+    "title": "Math Formula Review",
+    "subject": "Trigonometry",
+    "duration": "1h",
+    "priority": "Low",
+    "progress": 95
+  },
+  {
+    "id": 18,
+    "title": "Physics Concept Review",
+    "subject": "Electrostatics",
+    "duration": "1h 40m",
+    "priority": "High",
+    "progress": 50
+  },
+  {
+    "id": 19,
+    "title": "Chemistry Practice Questions",
+    "subject": "Inorganic",
+    "duration": "2h 10m",
+    "priority": "Medium",
+    "progress": 65
+  },
+  {
+    "id": 20,
+    "title": "English Writing Practice",
+    "subject": "Grammar",
+    "duration": "45m",
+    "priority": "Low",
+    "progress": 70
+  }
+]
